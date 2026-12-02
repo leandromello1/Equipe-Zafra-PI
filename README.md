@@ -177,7 +177,7 @@ Atores envolvidos: Administrador. <br/>
 Visão geral: O administrador acessa sua área administrativa para gerenciar os cursos, professores, alunos e inscrições, podendo cadastrar, consultar, editar e excluir informações conforme as permissões disponíveis para cada funcionalidade. <br/>
 
 
-<strong>CASOS DE USO DETALHADO </strong>
+<strong>CASO DE USO DETALHADO </strong>
 
 Caso de Uso: Realizar inscrição em curso <br/>
 Ator: Aluno. <br/>
@@ -216,13 +216,17 @@ Pós-Condições: <br/>
 -O aluno pode consultar posteriormente a situação de sua inscrição por meio da plataforma.<br/>
 
 # 4. Modelo do banco de dados
-Não presente nesta etapa do P.I. no primeiro semestre.
+A modelagem do banco de dados da Plataforma Zafra foi realizada com base nos requisitos da aplicação, buscando organizar as informações e estabelecer os relacionamentos necessários entre as entidades do sistema. <br/>
+
+Para a elaboração dos modelos iniciais, foram utilizadas as ferramentas brModelo e draw.io. Já o MySQL Workbench foi utilizado para a criação do diagrama Entidade-Relacionamento (DER), permitindo visualizar a estrutura das tabelas e seus respectivos relacionamentos.<br/>
 
 # 5. Banco de dados
-Não presente nesta etapa do P.I. no primeiro semestre.
+O MySQL foi escolhido como Sistema de Gerenciamento de Banco de Dados (SGBD) por ser amplamente utilizado no desenvolvimento de aplicações e oferecer recursos para o armazenamento, a consulta e o gerenciamento das informações.<br/>
+
+O banco de dados foi criado e gerenciado utilizando o phpMyAdmin, disponibilizado pelo ambiente XAMPP, e o MySQL Workbench. Essas ferramentas facilitaram a execução de comandos SQL e as operações de inserção, alteração, consulta e exclusão de registros, sendo importantes durante o desenvolvimento e os testes da aplicação.<br/>
 
 # 6. Diagrama de classes
-Não presente nesta etapa do P.I. no primeiro semestre.
+O diagrama de classes é uma representação visual da estrutura de um sistema orientado a objetos.
 
 # 7. Estudo de viabilidade
 <strong>Viabilidade Operacional: </strong>
