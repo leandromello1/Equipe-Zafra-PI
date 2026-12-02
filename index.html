@@ -1,227 +1,341 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Prof. Zafra - Escola de Formação Profissional</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-</head>
-<body>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+
+  <body>
     <header class="header-main">
-        <div class="logo">
-            <img src="img/Icone.png" alt="Logo Zafra">
+      <div class="logo">
+        <img src="img/Icone.png" alt="Logo Zafra" />
+      </div>
+
+      <nav class="navbar">
+        <div class="nav-container">
+          <ul class="nav-links">
+            <li><a href="index.html" class="active">Início</a></li>
+            <li><a href="sobre-nos.html">Sobre Nós</a></li>
+            <li><a href="curso.html">Curso</a></li>
+            <li>
+              <a
+                href="sistema/index.php?controle=UsuarioController&amp;metodo=login"
+                class="btn-login"
+              >
+                Login
+              </a>
+            </li>
+          </ul>
         </div>
-        <nav class="navbar">
-            <div class="nav-container">
-                <ul class="nav-links">
-                    <li><a href="#" class="active">Início</a></li>
-                    <li><a href="sobre-nos.html">Sobre Nós</a></li>
-                    <li><a href="curso.html">Curso</a></li>
-                    <li><a href="#" class="btn-login">Login</a></li>
-                </ul>
-            </div>
-        </nav>
+      </nav>
     </header>
 
     <main class="hero">
-        <div class="hero-content">
-            <h1 class="titulo-hero">TRANSFORME SEU<br>FUTURO <span class="destaque">EM 1 MÊS!</span></h1>
-            
-            <p class="parágrafo">
-                Cursos profissionalizantes gratuitos, rápidos e de qualidade para você conquistar novas oportunidades.
-            </p>
+      <div class="hero-content">
+        <h1 class="titulo-hero">
+          TRANSFORME SEU<br />FUTURO <span class="destaque">EM 1 MÊS!</span>
+        </h1>
 
-            <div class="diferenciais">
-                <div class="diferencial">
-                    <div class="icon-circle"><i class="bi bi-mortarboard"></i></div>
-                    <p>100% GRATUITO</p>
-                </div>
-                <div class="diferencial">
-                    <div class="icon-circle"><i class="bi bi-patch-check-fill"></i></div>
-                    <p>CERTIFICADO INCLUSO</p>
-                </div>
-                <div class="diferencial">
-                    <div class="icon-circle"><i class="bi bi-calendar-week"></i></div>
-                    <p>DURAÇÃO DE 1 MÊS</p>
-                </div>
-                <div class="diferencial">
-                    <div class="icon-circle"><i class="bi bi-people-fill"></i></div>
-                    <p>PARA PESSOAS ACIMA DE 16 ANOS</p>
-                </div>
-            </div>
+        <p class="parágrafo">
+          Cursos profissionalizantes gratuitos, rápidos e de qualidade para você
+          conquistar novas oportunidades.
+        </p>
 
-            <div class="botoes">
-                <button class="botao-um">SOBRE O CURSO <i class="bi bi-arrow-right-short seta"></i></button>
-                <a href="sobre-nos.html" class="botao-dois">CONHECER O PROJETO <i class="bi bi-arrow-right-short seta"></i></a>
+        <div class="diferenciais">
+          <div class="diferencial">
+            <div class="icon-circle"><i class="bi bi-mortarboard"></i></div>
+            <p>100% GRATUITO</p>
+          </div>
+
+          <div class="diferencial">
+            <div class="icon-circle">
+              <i class="bi bi-patch-check-fill"></i>
             </div>
+            <p>CERTIFICADO INCLUSO</p>
+          </div>
+
+          <div class="diferencial">
+            <div class="icon-circle"><i class="bi bi-calendar-week"></i></div>
+            <p>DURAÇÃO DE 1 MÊS</p>
+          </div>
+
+          <div class="diferencial">
+            <div class="icon-circle"><i class="bi bi-people-fill"></i></div>
+            <p>PARA PESSOAS ACIMA DE 16 ANOS</p>
+          </div>
         </div>
 
-     <div class="foto">
-        <img src="img/aluno.png" alt="Estudante sorrindo segurando livros">
-     </div>
+        <div class="botoes">
+          <button
+            type="button"
+            class="botao-um"
+            onclick="window.location.href = 'curso.html'"
+          >
+            SOBRE O CURSO <i class="bi bi-arrow-right-short seta"></i>
+          </button>
+
+          <a href="sobre-nos.html" class="botao-dois">
+            CONHECER O PROJETO
+            <i class="bi bi-arrow-right-short seta"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="foto">
+        <img src="img/aluno.png" alt="Estudante sorrindo segurando livros" />
+      </div>
     </main>
 
     <section class="indicadores">
-        <div class="indicador">
-            <h3>+50</h3>
-            <p>Alunos formados</p>
-        </div>
-        <div class="indicador">
-            <h3>10</h3>
-            <p>Módulos</p>
-        </div>
-        <div class="indicador">
-            <h3>9</h3>
-            <p>Encontros</p>
-            <p>Presenciais</p>
-        </div>
+      <div class="indicador">
+        <h3>+50</h3>
+        <p>Alunos formados</p>
+      </div>
+
+      <div class="indicador">
+        <h3>10</h3>
+        <p>Módulos</p>
+      </div>
+
+      <div class="indicador">
+        <h3>9</h3>
+        <p>Encontros</p>
+        <p>Presenciais</p>
+      </div>
     </section>
 
-    <hr class="linha-divisoria">
+    <hr class="linha-divisoria" />
 
     <section class="sobre">
-        <span class="titulo">&#9668; SOBRE O PROJETO &#9658;</span>
-        
-        <div class="sobre-container">
-            
+      <span class="titulo">&#9668; SOBRE O PROJETO &#9658;</span>
 
-            <div class="sobre-texto">
-                <h2>Educação, capacitação e<br>oportunidade em um só lugar</h2>
-                <p>O projeto foi criado para apoiar pessoas que enfrentam dificuldades para entrar no mercado de trabalho devido a baixa escolaridade, falta de experiência ou oportunidades.</p>
-                <p>Durante 1 mês, os alunos recebem formação profissional, orientação comportamental, apoio para entrevistas e contratação em empresas parceiras.</p>
-            </div>
+      <div class="sobre-container">
+        <div class="sobre-texto">
+          <h2>Educação, capacitação e<br />oportunidade em um só lugar</h2>
 
-            <div class="sobre-imagem">
-                <img src="img/maquina.png" alt="Oficina de capacitação com tornos mecânicos">
-            </div>
+          <p>
+            O projeto foi criado para apoiar pessoas que enfrentam dificuldades
+            para entrar no mercado de trabalho devido a baixa escolaridade,
+            falta de experiência ou oportunidades.
+          </p>
+
+          <p>
+            Durante 1 mês, os alunos recebem formação profissional, orientação
+            comportamental, apoio para entrevistas e contratação em empresas
+            parceiras.
+          </p>
         </div>
+
+        <div class="sobre-imagem">
+          <img
+            src="img/maquina.png"
+            alt="Oficina de capacitação com tornos mecânicos"
+          />
+        </div>
+      </div>
     </section>
 
-    <hr class="linha-divisoria">
+    <hr class="linha-divisoria" />
 
     <section class="como-funciona">
-        <span class="titulo"> &#9668; COMO FUNCIONA  &#9658;</span>
-        <h2 class="titulo-jornada">A jornada do aluno</h2>
+      <span class="titulo">&#9668; COMO FUNCIONA &#9658;</span>
+      <h2 class="titulo-jornada">A jornada do aluno</h2>
 
-       <div class="card-container">
-  
-  <div class="card">
-    <div class="card-header">
-      <span class="number">1</span>
-      <h3>Inscrição</h3>
-    </div>
-    <div class="card-content">
-      <p>O aluno realiza a inscrição no portal</p>
-    </div>
-  </div>
+      <div class="card-container">
+        <div class="card">
+          <div class="card-header">
+            <span class="number">1</span>
+            <h3>Inscrição</h3>
+          </div>
 
-  <div class="card">
-    <div class="card-header">
-      <span class="number">2</span>
-      <h3>Capacitação</h3>
-    </div>
-    <div class="card-content">
-      <p>Curso presencial com aulas práticas e desenvolvimento técnico</p>
-    </div>
-  </div>
+          <div class="card-content">
+            <p>O aluno realiza a inscrição no portal</p>
+          </div>
+        </div>
 
-  <div class="card">
-    <div class="card-header">
-      <span class="number">3</span>
-      <h3>Preparo</h3>
-    </div>
-    <div class="card-content">
-      <p>Treinamento para entrevistas, currículo e postura profissional</p>
-    </div>
-  </div>
+        <div class="card">
+          <div class="card-header">
+            <span class="number">2</span>
+            <h3>Capacitação</h3>
+          </div>
 
-  <div class="card">
-    <div class="card-header">
-      <span class="number">4</span>
-      <h3>Emprego</h3>
-    </div>
-    <div class="card-content">
-      <p>Encaminhamento para empresas parceiras e vagas disponíveis</p>
-    </div>
-  </div>
+          <div class="card-content">
+            <p>Curso presencial com aulas práticas e desenvolvimento técnico</p>
+          </div>
+        </div>
 
-</div>
+        <div class="card">
+          <div class="card-header">
+            <span class="number">3</span>
+            <h3>Preparo</h3>
+          </div>
 
-          
+          <div class="card-content">
+            <p>
+              Treinamento para entrevistas, currículo e postura profissional
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <span class="number">4</span>
+            <h3>Emprego</h3>
+          </div>
+
+          <div class="card-content">
+            <p>Encaminhamento para empresas parceiras e vagas disponíveis</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <hr class="linha-divisoria">
+    <hr class="linha-divisoria" />
 
     <section class="nossos-parceiros">
-        <span class="titulo">&#9668; NOSSOS PARCEIROS &#9658;</span>
+      <span class="titulo">&#9668; NOSSOS PARCEIROS &#9658;</span>
 
-        <div class="parceiros-grid">
-            <div class="parceiro-card"><img src="img/Raide_Jahu.png" alt="Raide Jahú"></div>
-            <div class="parceiro-card"><img src="img/GJ_Embalagens.png" alt="Grupo Jauense Embalagens"></div>
-            <div class="parceiro-card"><img src="img/Valseg.png" alt="Valseg"></div>
-            <div class="parceiro-card"><img src="img/elringklinger.png" alt="Elringklinger"></div>
-            <div class="parceiro-card"><img src="img/limer_stamp.png" alt="Limer Stamp"></div>
-            <div class="parceiro-card"><img src="img/Fatec_Jahu.png" alt="Fatec Jahu"></div>
-            <div class="parceiro-card"><img src="img/Maisrh.png" alt="Mais RH"></div>
-            <div class="parceiro-card"><img src="img/Jr.png" alt="JR"></div>
-            <div class="parceiro-card"><img src="img/santoantonio.png" alt="Santo Antonio"></div>
+      <div class="parceiros-grid">
+        <div class="parceiro-card">
+          <img src="img/Raide_Jahu.png" alt="Raide Jahú" />
         </div>
+
+        <div class="parceiro-card">
+          <img src="img/GJ_Embalagens.png" alt="Grupo Jauense Embalagens" />
+        </div>
+
+        <div class="parceiro-card">
+          <img src="img/Valseg.png" alt="Valseg" />
+        </div>
+
+        <div class="parceiro-card">
+          <img src="img/elringklinger.png" alt="Elringklinger" />
+        </div>
+
+        <div class="parceiro-card">
+          <img src="img/limer_stamp.png" alt="Limer Stamp" />
+        </div>
+
+        <div class="parceiro-card">
+          <img src="img/Fatec_Jahu.png" alt="Fatec Jahu" />
+        </div>
+
+        <div class="parceiro-card">
+          <img src="img/Maisrh.png" alt="Mais RH" />
+        </div>
+
+        <div class="parceiro-card">
+          <img src="img/Jr.png" alt="JR" />
+        </div>
+
+        <div class="parceiro-card">
+          <img src="img/santoantonio.png" alt="Santo Antonio" />
+        </div>
+      </div>
     </section>
 
     <footer class="footer-main">
-        <div class="footer-container">
-            <div class="footer-column brand-col">
-                <div class="footer-logo">
-                    <img src="img/Logo.png" alt="Logo Zafra">
-                </div>
-                <p class="footer-descricao">
-                    Educação gratuita e de qualidade para transformar vidas e construir um futuro melhor
-                </p>
-            </div>
+      <div class="footer-container">
+        <div class="footer-column brand-col">
+          <div class="footer-logo">
+            <img src="img/Logo.png" alt="Logo Zafra" />
+          </div>
 
-            <div class="footer-column">
-                <h3>NAVEGAÇÃO</h3>
-                <ul>
-                    <li><a href="#">Início</a></li>
-                    <li><a href="sobre-nos.html">Sobre Nós</a></li>
-                    <li><a href="#">Inscrição</a></li>
-                    <li><a href="#">Login</a></li>
-                    <li><a href="#">Cadastro</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-column contact-col">
-                <h3>CONTATO</h3>
-                <ul>
-                    <li><i class="bi bi-envelope"></i>escola.prof.zafra@gmail.com</li>
-                    <li><i class="bi bi-pin-map-fill"></i><span> José Lúcio de Carvalho, 779 B - Jaú</span></li>
-                    <li><i class="bi bi-whatsapp"></i> <span>(14) 99688-1600 - Fale conosco</span></li>
-                    <li><i class="bi bi-whatsapp"></i><span>(19) 99787-1600 - Inscreva-se</span></li>
-                </ul>
-            </div>
-
-            <div class="footer-column">
-                <h3>NOSSAS REDES</h3>
-                <ul>
-                    <li><a href="#"><i class="bi bi-instagram"></i><span>@escola.prof.zafra</span></a></li>
-                </ul>
-            </div>
-
+          <p class="footer-descricao">
+            Educação gratuita e de qualidade para transformar vidas e construir
+            um futuro melhor
+          </p>
         </div>
 
-        <div class="footer-bottom">
-            <div class="footer-divisória"></div>
-            <p>&copy; 2025 Escola de Formação Profissional Prof. Zafra. Todos os direitos reservados.</p>
+        <div class="footer-column">
+          <h3>NAVEGAÇÃO</h3>
+
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre-nos.html">Sobre Nós</a></li>
+            <li>
+              <a
+                href="sistema/index.php?controle=CursoController&amp;metodo=disponiveis"
+              >
+                Inscrição
+              </a>
+            </li>
+            <li>
+              <a
+                href="sistema/index.php?controle=UsuarioController&amp;metodo=login"
+              >
+                Login
+              </a>
+            </li>
+            <li>
+              <a
+                href="sistema/index.php?controle=UsuarioController&amp;metodo=inserir"
+              >
+                Cadastro
+              </a>
+            </li>
+          </ul>
         </div>
+
+        <div class="footer-column contact-col">
+          <h3>CONTATO</h3>
+
+          <ul>
+            <li><i class="bi bi-envelope"></i>escola.prof.zafra@gmail.com</li>
+
+            <li>
+              <i class="bi bi-pin-map-fill"></i>
+              <span> José Lúcio de Carvalho, 779 B - Jaú</span>
+            </li>
+
+            <li>
+              <i class="bi bi-whatsapp"></i>
+              <span>(14) 99688-1600 - Fale conosco</span>
+            </li>
+
+            <li>
+              <i class="bi bi-whatsapp"></i>
+              <span>(19) 99787-1600 - Inscreva-se</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>NOSSAS REDES</h3>
+
+          <ul>
+            <li>
+              <a href="#">
+                <i class="bi bi-instagram"></i>
+                <span>@escola.prof.zafra</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-divisória"></div>
+
+        <p>
+          &copy; 2025 Escola de Formação Profissional Prof. Zafra. Todos os
+          direitos reservados.
+        </p>
+      </div>
     </footer>
-
-
-</body>
+  </body>
 </html>

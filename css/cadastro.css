@@ -1,0 +1,304 @@
+/* =====================================================
+   CADASTRO - PLATAFORMA ZAFRA
+   ===================================================== */
+
+.pagina-cadastro {
+  background-color: #f5f7fb;
+}
+
+/* =====================================================
+   AREA PRINCIPAL
+   ===================================================== */
+
+.cadastro-main {
+  flex: 1;
+  width: 90%;
+  max-width: 1000px;
+  margin: 55px auto;
+}
+
+.cadastro-cabecalho {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cadastro-cabecalho span {
+  display: inline-block;
+  color: #60a1af;
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.cadastro-cabecalho h1 {
+  color: #1e3983;
+  font-family: "Roboto", sans-serif;
+  font-size: 38px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.cadastro-cabecalho p {
+  color: #666;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* =====================================================
+   CARD DO FORMULARIO
+   ===================================================== */
+
+.cadastro-card {
+  background-color: #ffffff;
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* =====================================================
+   SECOES DO FORMULARIO
+   ===================================================== */
+
+.cadastro-secao {
+  margin-bottom: 35px;
+}
+
+.cadastro-secao h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #1e3983;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+
+  padding-bottom: 12px;
+  margin-bottom: 22px;
+
+  border-bottom: 2px solid #edf0f5;
+}
+
+.cadastro-secao h2 i {
+  color: #60a1af;
+  font-size: 23px;
+}
+
+/* =====================================================
+   ORGANIZACAO DOS CAMPOS
+   ===================================================== */
+
+.cadastro-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cadastro-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo-largo {
+  grid-column: 1 / -1;
+}
+
+.cadastro-campo label {
+  color: #334155;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.cadastro-campo input {
+  width: 100%;
+  height: 46px;
+
+  padding: 0 14px;
+
+  border: 1px solid #d5dce5;
+  border-radius: 7px;
+
+  background-color: #f8fafc;
+
+  color: #2b2b2b;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.cadastro-campo input:focus {
+  border-color: #60a1af;
+  box-shadow: 0 0 0 3px rgba(96, 161, 175, 0.14);
+  background-color: #ffffff;
+}
+
+.cadastro-campo input::placeholder {
+  color: #9ca3af;
+}
+
+/* =====================================================
+   MENSAGENS DE VALIDACAO
+   ===================================================== */
+
+.cadastro-erro {
+  color: #c62828;
+  font-family: "Roboto", sans-serif;
+  font-size: 13px;
+  margin-top: -2px;
+}
+
+.cadastro-alerta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 14px 16px;
+  margin-bottom: 25px;
+
+  border-radius: 8px;
+
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+}
+
+.cadastro-alerta-sucesso {
+  background-color: #e9f7ef;
+  border: 1px solid #b7e4c7;
+  color: #237a43;
+}
+
+.cadastro-alerta-erro {
+  background-color: #fff0f0;
+  border: 1px solid #f3c1c1;
+  color: #b42318;
+}
+
+.cadastro-alerta i {
+  font-size: 19px;
+}
+
+/* =====================================================
+   BOTAO DE CADASTRO
+   ===================================================== */
+
+.cadastro-botoes {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.cadastro-botao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  width: 100%;
+  max-width: 400px;
+  height: 52px;
+
+  border: none;
+  border-radius: 7px;
+
+  background-color: #1e3983;
+  color: #ffffff;
+
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    transform 0.2s;
+}
+
+.cadastro-botao:hover {
+  background-color: #0f2563;
+  transform: translateY(-2px);
+}
+
+.cadastro-botao i {
+  font-size: 18px;
+}
+
+/* =====================================================
+   LINK PARA LOGIN
+   ===================================================== */
+
+.cadastro-login {
+  text-align: center;
+  margin-top: 25px;
+
+  color: #64748b;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+}
+
+.cadastro-login a {
+  color: #1e3983;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.cadastro-login a:hover {
+  color: #60a1af;
+  text-decoration: underline;
+}
+
+/* =====================================================
+   RESPONSIVIDADE
+   ===================================================== */
+
+@media (max-width: 768px) {
+  .cadastro-main {
+    width: 94%;
+    margin: 35px auto;
+  }
+
+  .cadastro-card {
+    padding: 25px 20px;
+  }
+
+  .cadastro-cabecalho h1 {
+    font-size: 30px;
+  }
+
+  .cadastro-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .campo-largo {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .cadastro-card {
+    padding: 22px 16px;
+  }
+
+  .cadastro-cabecalho h1 {
+    font-size: 26px;
+  }
+
+  .cadastro-cabecalho p {
+    font-size: 15px;
+  }
+
+  .cadastro-secao h2 {
+    font-size: 18px;
+  }
+}
