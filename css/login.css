@@ -1,0 +1,305 @@
+/* =====================================================
+   LOGIN - PLATAFORMA ZAFRA
+   ===================================================== */
+
+.pagina-login {
+  background-color: #f5f7fb;
+}
+
+/* =====================================================
+   AREA PRINCIPAL
+   ===================================================== */
+
+.login-main {
+  flex: 1;
+  width: 90%;
+  max-width: 480px;
+  margin: 65px auto;
+}
+
+.login-cabecalho {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-cabecalho span {
+  display: inline-block;
+  color: #60a1af;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.login-cabecalho h1 {
+  color: #1e3983;
+  font-family: "Roboto", sans-serif;
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.login-cabecalho p {
+  color: #666;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* =====================================================
+   CARD DE LOGIN
+   ===================================================== */
+
+.login-card {
+  background-color: #ffffff;
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.06);
+}
+
+.login-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 65px;
+  height: 65px;
+
+  margin: 0 auto 18px;
+
+  background-color: #1e3983;
+  color: #ffffff;
+
+  border-radius: 50%;
+  font-size: 29px;
+}
+
+.login-card h2 {
+  text-align: center;
+  color: #1e3983;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.login-descricao {
+  text-align: center;
+  color: #777;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* =====================================================
+   CAMPOS DO FORMULARIO
+   ===================================================== */
+
+.login-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.login-campo label {
+  color: #334155;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.login-input {
+  display: flex;
+  align-items: center;
+
+  height: 49px;
+
+  padding: 0 14px;
+
+  background-color: #f8fafc;
+  border: 1px solid #d5dce5;
+  border-radius: 7px;
+
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.login-input:focus-within {
+  background-color: #ffffff;
+  border-color: #60a1af;
+  box-shadow: 0 0 0 3px rgba(96, 161, 175, 0.14);
+}
+
+.login-input i {
+  color: #8995a5;
+  font-size: 18px;
+  margin-right: 12px;
+}
+
+.login-input input {
+  width: 100%;
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #2b2b2b;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+}
+
+.login-input input::placeholder {
+  color: #9ca3af;
+}
+
+/* =====================================================
+   MENSAGENS
+   ===================================================== */
+
+.login-erro {
+  color: #c62828;
+  font-family: "Roboto", sans-serif;
+  font-size: 13px;
+}
+
+.login-alerta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 13px 15px;
+  margin-bottom: 22px;
+
+  border-radius: 8px;
+
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+}
+
+.login-alerta-sucesso {
+  background-color: #e9f7ef;
+  border: 1px solid #b7e4c7;
+  color: #237a43;
+}
+
+.login-alerta-erro {
+  background-color: #fff0f0;
+  border: 1px solid #f3c1c1;
+  color: #b42318;
+}
+
+.login-alerta i {
+  font-size: 18px;
+}
+
+/* =====================================================
+   BOTAO DE LOGIN
+   ===================================================== */
+
+.login-botao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 100%;
+  height: 52px;
+
+  margin-top: 10px;
+
+  border: none;
+  border-radius: 7px;
+
+  background-color: #1e3983;
+  color: #ffffff;
+
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s,
+    transform 0.2s;
+}
+
+.login-botao:hover {
+  background-color: #0f2563;
+  transform: translateY(-2px);
+}
+
+.login-botao i {
+  font-size: 18px;
+}
+
+/* =====================================================
+   LINK PARA CADASTRO
+   ===================================================== */
+
+.login-cadastro {
+  text-align: center;
+
+  margin-top: 28px;
+  padding-top: 22px;
+
+  border-top: 1px solid #edf0f5;
+
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 14px;
+}
+
+.login-cadastro p {
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.login-cadastro a {
+  color: #1e3983;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-cadastro a:hover {
+  color: #60a1af;
+  text-decoration: underline;
+}
+
+/* =====================================================
+   RESPONSIVIDADE
+   ===================================================== */
+
+@media (max-width: 768px) {
+  .login-main {
+    width: 94%;
+    margin: 40px auto;
+  }
+
+  .login-card {
+    padding: 30px 25px;
+  }
+
+  .login-cabecalho h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 25px 18px;
+  }
+
+  .login-cabecalho h1 {
+    font-size: 26px;
+  }
+
+  .login-cabecalho p {
+    font-size: 15px;
+  }
+}
