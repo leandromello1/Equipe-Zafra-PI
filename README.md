@@ -3,11 +3,8 @@ Projeto Interdisciplinar do curso de Desenvolvimento de Software Multiplataforma
 <br/><br/>
 
 <p>Grupo 7</p>
-<p>Ana Luisa Zaratin Fria</p>
 <p>Arthur Canzian</p>
 <p>Leandro Prado de Mello Gusmão</p>
-<p>Luiz Henrique de Araújo</p>
-<p>Renan de Azevedo e Silva</p>
 <br/><br/>
 
 <p align="left" style="font-size:28px;"><strong><em>Documentação do PI</em></strong></p>
@@ -150,7 +147,73 @@ RNF8 – Desenvolvimento em módulos
 <p>O sistema deve ser desenvolvido de forma modular para facilitar manutenção.</p>
 
 # 3. Modelo de casos de uso
-Não presente nesta etapa do P.I. no primeiro semestre.
+O diagrama de casos de uso, serve como representação visual para mostrar as principais funcionalidades de um sistema. Ele descreve as interações entre os atores (usuários) e o sistema por meio dos "casos de uso", que são as ações ou os serviços oferecidos. 
+
+ 
+ <strong>CASOS DE USO RESUMIDOS </strong>
+
+Caso de Uso: Acessar funcionalidades públicas <br/>
+Atores envolvidos: Visitante. <br/>
+Visão geral: O visitante acessa a Plataforma Zafra para visualizar informações sobre a escola, consultar os cursos disponíveis e realizar seu cadastro na plataforma. <br/>
+ 
+
+Caso de Uso: Realizar login<br/> 
+Atores envolvidos: Aluno, Professor e Administrador. <br/>
+Visão geral: O usuário informa seu e-mail e senha cadastrados na plataforma para realizar o login e acessar as funcionalidades disponíveis de acordo com seu perfil de acesso. <br/>
+
+
+Caso de Uso: Gerenciar atividades do aluno <br/>
+Atores envolvidos: Aluno. <br/>
+Visão geral: O aluno acessa sua área na plataforma para consultar informações dos cursos, realizar inscrições, acompanhar a situação de suas inscrições e visualizar os cursos nos quais está inscrito. <br/>
+
+
+Caso de Uso: Gerenciar atividades do professor <br/>
+Atores envolvidos: Professor. <br/>
+Visão geral: O professor acessa sua área na plataforma para gerenciar suas turmas, visualizar os alunos inscritos nos cursos pelos quais é responsável e registrar a frequência dos alunos durante as aulas. <br/>
+
+
+Caso de Uso: Gerenciar a plataforma <br/>
+Atores envolvidos: Administrador. <br/>
+Visão geral: O administrador acessa sua área administrativa para gerenciar os cursos, professores, alunos e inscrições, podendo cadastrar, consultar, editar e excluir informações conforme as permissões disponíveis para cada funcionalidade. <br/>
+
+
+<strong>CASOS DE USO DETALHADO </strong>
+
+Caso de Uso: Realizar inscrição em curso <br/>
+Ator: Aluno. <br/>
+
+Pré-condições: <br/>
+-O aluno deve possuir cadastro na Plataforma Zafra. <br/>
+-O aluno deve estar autenticado na plataforma, utilizando seu e-mail e senha. <br/>
+-O curso desejado deve estar disponível para inscrição. <br/>
+
+Fluxo Principal (Sucesso): <br/>
+-O aluno acessa a Plataforma Zafra e realiza o login utilizando seu e-mail e senha cadastrados. <br/>
+-Após acessar sua conta, o aluno navega até a área de cursos disponíveis. <br/>
+-O sistema apresenta os cursos oferecidos pela Escola Zafra, juntamente com suas respectivas informações. <br/>
+-O aluno seleciona o curso no qual deseja realizar sua inscrição. <br/>
+-O sistema apresenta os detalhes do curso selecionado para que o aluno possa consultar suas informações. <br/>
+-O aluno seleciona a opção para realizar sua inscrição no curso. <br/>
+-O sistema verifica a quantidade de vagas disponíveis no curso selecionado. <br/>
+-Caso existam vagas disponíveis, o sistema registra a inscrição do aluno com o status de confirmada. <br/>
+-O sistema apresenta uma mensagem informando que a inscrição foi realizada com sucesso e que a vaga está confirmada. <br/>
+
+Fluxo Alternativo: <br/>
+1. Curso sem vagas disponíveis: <br/>
+1.1. Caso todas as vagas do curso estejam preenchidas, o sistema permite que o aluno entre na lista de espera. <br/>
+1.2. O sistema registra a inscrição do aluno com o status de lista de espera. <br/>
+1.3. O sistema apresenta uma mensagem informando que não existem vagas disponíveis no momento e que o aluno foi adicionado à lista de espera. <br/>
+
+2. Curso indisponível: <br/>
+2.1. Caso o curso não esteja disponível para inscrição, o sistema informa ao aluno que não é possível realizar a inscrição naquele momento. <br/>
+
+3. Falha ao realizar a inscrição: <br/>
+3.1. Caso ocorra algum problema durante o processamento da solicitação, o sistema informa ao aluno que não foi possível concluir a inscrição. <br/>
+
+Pós-Condições: <br/>
+-A inscrição do aluno fica registrada no banco de dados da Plataforma Zafra. <br/>
+-O status da inscrição é definido como confirmada, caso existam vagas disponíveis, ou lista de espera, caso todas as vagas estejam preenchidas. <br/>
+-O aluno pode consultar posteriormente a situação de sua inscrição por meio da plataforma.<br/>
 
 # 4. Modelo do banco de dados
 Não presente nesta etapa do P.I. no primeiro semestre.
